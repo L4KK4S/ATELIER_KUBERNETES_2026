@@ -61,8 +61,8 @@
 ## Bonus (facultatif)
 
 14. Bonus réalisés et remarques :
-    >
+    > A — Ingress Traefik vers le Service `site`, vérifié sur le port 8081. B — Ajout d'une `readinessProbe` HTTP sur `/`, avec des requests CPU/mémoire de `50m`/`32Mi` et des limits de `100m`/`64Mi`. Les bonus C et D n'ont pas été réalisés.
 
 ---
 
-**Score obtenu avec `./scripts/check.sh` :** 15 / 18
+**Score obtenu avec `./scripts/check.sh` :** 18 / 18
